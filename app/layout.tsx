@@ -28,8 +28,8 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <div className="relative overflow-hidden">
-          <div className="pt-6 pb-16 sm:pb-24 bg-radial relative from-violet-300 via-transparent to-transparent">
+        <div className="relative h-screen">
+          <div className="pt-6 pb-16 h-full bg-radial relative from-violet-300 via-transparent to-transparent">
             <Header />
             {children}
           </div>

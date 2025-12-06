@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export const Header = () => {
   return (
     <div className="mx-auto px-4 sm:px-6 max-w-7xl">
@@ -7,41 +9,16 @@ export const Header = () => {
       >
         <div className="items-center md:absolute md:inset-y-0 md:left-0 flex flex-1">
           <div className="items-center justify-between w-full md:w-auto flex">
-            <a href="#">
-              <span className="sr-only">SaaSPro</span>
-              <img
-                alt="SaaSPro Logo"
-                src="https://res.cloudinary.com/speedwares/image/upload/v1659284687/windframe-logo-main_daes7r.png"
-                className="h-6 w-auto sm:h-8"
-              />
-            </a>
-            <div className="items-center md:hidden -mr-2 flex">
-              <button
-                aria-expanded="false"
-                type="button"
-                className="mobile-menu-button p-2 inline-flex hover:text-gray-600 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500 bg-white rounded-md items-center justify-center text-gray-500"
-              >
-                <span className="sr-only">Open main menu</span>
-                <svg
-                  className="h-6 w-6"
-                  xmlns="http://www.w3.org/2000/svg"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  id="Windframe_0HJrazxGX"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M4 6h16M4 12h16M4 18h16"
-                  ></path>
-                </svg>
-              </button>
-            </div>
+            <Image 
+                src="/nextjs.jpg"
+                alt="logo"
+                height={100}
+                width={100}
+                className="h-16 w-auto"
+            />
           </div>
         </div>
-        <div className="md:flex md:space-x-10 hidden">
+        <div className="flex space-x-10">
           <a
             href="#"
             className="font-medium text-gray-600 hover:text-indigo-600"
